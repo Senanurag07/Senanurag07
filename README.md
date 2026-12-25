@@ -9,7 +9,19 @@
 
 ### 🛠️ Tech Stack
 
-React.js · Next.js · SvelteKit · TypeScript · JavaScript · Node.js · NestJS · Tailwind CSS · shadcn/ui · MongoDB · Three.js · GSAP · Framer Motion · Docker · Git
+**Languages:** JavaScript · TypeScript · HTML5 · CSS3
+
+**Frontend:** React.js · Next.js · Astro · SvelteKit · Redux Toolkit · React Router · Vite
+
+**Styling & UI:** Tailwind CSS · shadcn/ui · Radix UI · Headless UI
+
+**Animation & 3D:** Three.js · React Three Fiber · GSAP · Framer Motion · Lenis
+
+**Forms & Validation:** React Hook Form · Zod
+
+**Backend & Database:** Node.js · Express.js · NestJS · MongoDB · Mongoose · JWT Authentication
+
+**Tools:** Git · Docker · Postman · ESLint · VS Code
 
 ### 🚀 Featured Projects
 
