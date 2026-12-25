@@ -17,4 +17,6 @@ React.js · Next.js · TypeScript · JavaScript · Node.js · NestJS · Tailwind
 - **[Kuche7.com](https://kuche7.com)** — Premium modular kitchen & interiors website built with React, Next.js and Tailwind CSS at Flashy Tech Solutions, focused on performance, responsive design and pixel-perfect UI.
 - **[TripHunter](https://www.triphunter.in)** — Travel experiences platform I worked on at Flashy Tech Solutions.
 - **[Tripzee Holidays](https://www.tripzeeholidays.com)** — Group travel and holiday packages website I worked on at Flashy Tech Solutions.
+- **[Go Pravasa](https://www.gopravasa.com)** — Bengaluru-based travel and tour packages website I worked on at Flashy Tech Solutions.
+- **[Click & Scale](https://www.clickandscale.com)** — Performance marketing agency website I worked on at Flashy Tech Solutions.
 - **[Deepa's Kayakalp](https://www.deepaskayakalp.com)** — Salon & academy website; the first project of my career.
