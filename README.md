@@ -13,5 +13,5 @@ React.js · Next.js · TypeScript · JavaScript · Node.js · NestJS · Tailwind
 
 ### 🚀 Featured Projects
 
-- **[Kuche7.com](https://kuche7.com)** — Premium modular kitchen & interiors website built with React, Next.js and Tailwind CSS, focused on performance, responsive design and pixel-perfect UI. Also built a Three.js 3D kitchen-customisation prototype for the client, letting customers change colours and move or remove elements like the fridge in a 3D view of their kitchen.
-- **[ipec.com](https://ipec.com)** — Malaysia-based project that I built end to end.
+- **[ipec.com](https://ipec.com)** — Malaysia-based project and my first freelance project, which I built end to end.
+- **[Kuche7.com](https://kuche7.com)** — Premium modular kitchen & interiors website built with React, Next.js and Tailwind CSS at Flashy Tech Solutions, focused on performance, responsive design and pixel-perfect UI.
