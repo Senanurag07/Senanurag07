@@ -32,5 +32,7 @@
 - **[Go Pravasa](https://www.gopravasa.com)** — Bengaluru-based travel and tour packages website I worked on at Flashy Tech Solutions.
 - **[Tour Infinity](https://www.tourinfinity.in)** — Bengaluru-based travel agency website I worked on at Flashy Tech Solutions.
 - **[Tripaway Journey](https://tripawayjourney.com)** — Noida-based travel company website I worked on at Flashy Tech Solutions.
+- **[Trekkaro](https://www.trekkaro.com)** — Himalayan trekking platform I worked on at Flashy Tech Solutions.
+- **[Tourismo](https://www.tourismoguides.com)** — Travel guides platform I worked on at Flashy Tech Solutions.
 - **[Click & Scale](https://www.clickandscale.com)** — Performance marketing agency website I worked on at Flashy Tech Solutions.
 - **[Deepa's Kayakalp](https://www.deepaskayakalp.com)** — Salon & academy website; the first project of my career.
