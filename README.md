@@ -9,9 +9,9 @@
 
 ### 🛠️ Tech Stack
 
-React.js · Next.js · TypeScript · JavaScript · Node.js · NestJS · Tailwind CSS · shadcn/ui · MongoDB · GSAP · Framer Motion · Docker · Git
+React.js · Next.js · TypeScript · JavaScript · Node.js · NestJS · Tailwind CSS · shadcn/ui · MongoDB · Three.js · GSAP · Framer Motion · Docker · Git
 
 ### 🚀 Featured Projects
 
-- **[Kuche7.com](https://kuche7.com)** — Premium modular kitchen & interiors website built with React, Next.js and Tailwind CSS, focused on performance, responsive design and pixel-perfect UI.
+- **[Kuche7.com](https://kuche7.com)** — Premium modular kitchen & interiors website built with React, Next.js and Tailwind CSS, focused on performance, responsive design and pixel-perfect UI. Also built a Three.js 3D kitchen-customisation prototype for the client, letting customers change colours and move or remove elements like the fridge in a 3D view of their kitchen.
 - **[ipec.com](https://ipec.com)** — Malaysia-based project that I built end to end.
